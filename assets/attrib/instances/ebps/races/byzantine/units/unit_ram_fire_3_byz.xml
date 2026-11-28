@@ -1,0 +1,71 @@
+<instance version="4" description="Byz Castle Age Ram with Greek Fire" template="ebps">
+	<uniqueid name="pbgid" value="2122503" />
+	<instance_reference name="parent_pbg" value="ebps\races\byzantine\units\unit_ram_3_byz" />
+	<list name="extensions" comment="When modifying, ensure changes are also reflected in workshop_fire_ram">
+		<template_reference name="exts" value="ebpextensions\cost_ext" List.ItemID="1004494232" List.ParentItemID="1004494232">
+			<group name="time_cost">
+				<enum_table name="cost">
+					<float name="gold" value="60" overrideParent="True" />
+					<float name="wood" value="200" overrideParent="True" />
+				</enum_table>
+			</group>
+		</template_reference>
+		<template_reference name="exts" value="ebpextensions\health_ext" List.ItemID="-487450359" List.ParentItemID="-487450359">
+			<float name="hitpoints" value="330" overrideParent="True" />
+		</template_reference>
+		<template_reference name="exts" value="ebpextensions\type_ext" List.ItemID="-1903432945" List.ParentItemID="-1903432945">
+			<list name="attack_target_restriction_on_victim" removedIds="1936881931, -1032832326, -780883146, 393855275, 812379461">
+			</list>
+		</template_reference>
+		<template_reference name="exts" value="ebpextensions\ui_ext" List.ItemID="517696132" List.ParentItemID="517696132">
+			<file name="icon_name" value="races\byzantine\units\chierosiphon" overrideParent="True" />
+		</template_reference>
+		<template_reference name="exts" value="ebpextensions\combat_ext" List.ItemID="-780527790" List.ParentItemID="-780527790">
+			<template_reference name="kill_action_tree" value="state_tree_reference_info">
+				<state_tree_node name="ActionTree_OpeningBranch" value="on_kill_byz" overrideParent="True" />
+			</template_reference>
+			<list name="hardpoints">
+				<group name="hardpoint" List.ItemID="1886312333" List.ParentItemID="1886312333">
+					<list name="weapon_table">
+						<group name="weapon" List.ItemID="827192862" List.ParentItemID="827192862">
+							<template_reference name="non_entity_weapon_wrapper" value="non_entity_weapon_wrapper">
+								<instance_reference name="non_entity_weapon_wrapper_pbg" value="weapon\races\byzantine\ranged\weapon_ram_flame_thrower_byz" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" />
+							</template_reference>
+							<group name="heading">
+								<float name="z" value="1" overrideParent="True" />
+							</group>
+						</group>
+					</list>
+				</group>
+			</list>
+		</template_reference>
+		<template_reference name="exts" value="ebpextensions\construction_ext" List.ItemID="1982550370" List.ParentItemID="1982550370">
+			<instance_reference name="on_construction_squad" value="sbps\races\byzantine\unit_ram_fire_3_byz" overrideParent="True" />
+			<group name="on_construction_complete_state_tree_refs">
+				<string name="on_construction_complete_entity_state_tree_ref" value="field_construct_palantine_school_byz" overrideParent="True" />
+				<string name="on_construction_plan_complete_global_state_tree_ref" value="" overrideParent="True" />
+				<string name="while_construction_complete_entity_state_tree_ref" value="" overrideParent="True" />
+			</group>
+		</template_reference>
+		<template_reference name="exts" value="ebpextensions\requirement_ext" List.ItemID="-37156415" List.ParentItemID="-37156415">
+			<list name="requirement_table">
+				<template_reference name="required" value="requirements\required_player_upgrade" List.ItemID="1917057421" List.ParentItemID="1917057421">
+					<enum name="reason" value="usage_and_display" overrideParent="True" />
+					<bool name="is_present" value="True" overrideParent="True" />
+					<instance_reference name="upgrade_name" value="upgrade\races\byzantine\units\upgrade_greek_fire_ram_byz" overrideParent="True" />
+				</template_reference>
+			</list>
+		</template_reference>
+		<template_reference name="exts" value="ebpextensions\tier_ext" List.ItemID="190341173" List.ParentItemID="190341173">
+			<list name="tier_group_list">
+				<list name="tier_group" removedIds="-286613603" List.ItemID="1208548349" List.ParentItemID="1208548349">
+					<group name="tier" List.ItemID="119126653" List.ParentItemID="119126653">
+						<instance_reference name="statetree_tier_requirements_pbg" value="" overrideParent="True" />
+						<instance_reference name="statetree_tier_pgb_upgrade_target_entity" value="" overrideParent="True" />
+						<instance_reference name="statetree_tier_pgb_upgrade_target_squad" value="" overrideParent="True" />
+					</group>
+				</list>
+			</list>
+		</template_reference>
+	</list>
+</instance>

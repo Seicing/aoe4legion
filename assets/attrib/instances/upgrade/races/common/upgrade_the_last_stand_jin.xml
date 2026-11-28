@@ -84,6 +84,8 @@
 					<bool name="is_secondary" value="False" />
 					<instance_reference name="secondary_issuable" value="" />
 				</group>
+				<template_reference name="ui_caster_info" value="">
+				</template_reference>
 			</template_reference>
 			<locstring name="help_text_controller" value="0" />
 			<locstring name="extra_text_controller" value="0" />
@@ -112,7 +114,7 @@
 				<bool name="is_present" value="False" />
 				<int name="max_completed" value="100" />
 				<int name="min_completed" value="1" />
-				<instance_reference name="upgrade_name" value="upgrade\races\common\upgrade_test5" mod="67987bbc33214c57b0617d9356614825" />
+				<instance_reference name="upgrade_name" value="upgrade\races\common\upgrade_the_last_stand_jin" mod="67987bbc33214c57b0617d9356614825" />
 				<bool name="include_queued" value="True" />
 				<group name="include_pbg_parenting">
 					<bool name="include_child_pbgs" value="False" />

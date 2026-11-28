@@ -159,6 +159,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -192,11 +194,11 @@
 					<bool name="can_be_cancelled" value="True" />
 					<int name="number_to_queue_up_to_when_modified" value="5" />
 					<list name="additional_squads">
-						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="723383825" />
+						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" overrideParent="True" List.ItemID="723383825" />
 						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_footman_wynguard_4_byz" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="-63785805" />
-						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="1213547273" />
-						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="-1790426038" />
-						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="-2042030096" />
+						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" overrideParent="True" List.ItemID="1213547273" />
+						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" overrideParent="True" List.ItemID="-1790426038" />
+						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_manatarms_3_byz" overrideParent="True" List.ItemID="-2042030096" />
 						<instance_reference name="additional_squad" value="sbps\races\byzantine\unit_footman_wynguard_4_byz" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="-168023385" />
 					</list>
 					<instance_reference name="hotkey_binding" value="" />
@@ -234,6 +236,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -309,6 +313,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -378,6 +384,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -453,6 +461,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -522,6 +532,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -597,6 +609,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -612,7 +626,7 @@
 				<instance_reference name="upgrade" value="upgrade\races\byzantine\research\upgrade_keep_mangonel_byz" overrideParent="True" List.ItemID="989498020" />
 				<instance_reference name="upgrade" value="upgrade\races\common\research\upgrade_keep_cannon" List.ItemID="622603772" />
 				<instance_reference name="upgrade" value="upgrade\races\common\research\economy\upgrade_tech_university_murder_holes_4" List.ItemID="257494359" />
-				<instance_reference name="upgrade" value="upgrade\races\common\upgrade_logothetes_system" mod="67987bbc33214c57b0617d9356614825" List.ItemID="353619973" />
+				<instance_reference name="upgrade" value="upgrade\races\common\upgrade_logothetes_system_byz" mod="67987bbc33214c57b0617d9356614825" List.ItemID="353619973" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\interactive_object_ext" List.ItemID="1887967718" List.ParentItemID="1887967718">

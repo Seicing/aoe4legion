@@ -14,14 +14,14 @@
 					<float name="gold" value="150" overrideParent="True" />
 					<float name="action" value="0" overrideParent="True" />
 				</enum_table>
-				<float name="time_seconds" value="35" overrideParent="True" />
+				<float name="time_seconds" value="10" overrideParent="True" />
 			</group>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\health_ext" List.ItemID="-788422057" List.ParentItemID="-788422057">
-			<float name="hitpoints" value="225" overrideParent="True" />
+			<float name="hitpoints" value="200" overrideParent="True" />
 			<enum_table name="armor_scaler_by_damage_type">
-				<float name="Melee" value="4" overrideParent="True" />
-				<float name="Ranged" value="4" overrideParent="True" />
+				<float name="Melee" value="3" overrideParent="True" />
+				<float name="Ranged" value="3" overrideParent="True" />
 			</enum_table>
 			<state_tree_node name="death_action_tree" value="" overrideParent="True" />
 		</template_reference>
@@ -33,7 +33,10 @@
 				<enum name="unit_type" value="ranged" List.ItemID="-1542710103" List.ListAction="Append" />
 				<enum name="unit_type" value="gunpowder" List.ItemID="-640873983" List.ListAction="Append" />
 				<enum name="unit_type" value="heavy" List.ItemID="-500771846" List.ListAction="Append" />
-				<enum name="unit_type" value="cavalry_handcannon" List.ItemID="681227242" List.ListAction="Append" />
+				<enum name="unit_type" value="cavalry_pistol_anim" overrideParent="True" List.ItemID="681227242" List.ListAction="Append" />
+			</list>
+			<list name="unit_type_list_selection_keybind_only">
+				<enum name="unit_type" value="hotkey_select_ranged_cavalry" overrideParent="True" List.ItemID="-1811030353" List.ParentItemID="-1811030353" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\tier_ext" List.ItemID="1078428342" List.ParentItemID="1078428342">
@@ -69,7 +72,7 @@
 							</template_reference>
 							<template_reference name="non_entity_weapon_wrapper" value="non_entity_weapon_wrapper" overrideParent="True">
 								<instance_reference name="non_entity_weapon_wrapper_pbg" value="weapon\races\hre\ranged\weapon_black_rider_4" overrideParent="True" />
-								<instance_reference name="animator_attachments" value="attachments\attachment_lists\races\rus\weapons\wpn_range_handcannon_4_rus" />
+								<instance_reference name="animator_attachments" value="attachments\attachment_lists\races\scots\weapons\wpn_range_border_reiver_4_sco" overrideParent="True" />
 								<string name="marker_name_parent" value="MetaRig_RArmPalmSocket" />
 							</template_reference>
 						</group>
@@ -78,7 +81,7 @@
 							</template_reference>
 							<template_reference name="non_entity_weapon_wrapper" value="non_entity_weapon_wrapper" overrideParent="True">
 								<instance_reference name="non_entity_weapon_wrapper_pbg" value="weapon\races\hre\ranged\weapon_black_rider_4_caracole" overrideParent="True" />
-								<instance_reference name="animator_attachments" value="attachments\attachment_lists\races\rus\weapons\wpn_range_handcannon_4_rus" />
+								<instance_reference name="animator_attachments" value="attachments\attachment_lists\races\scots\weapons\wpn_range_border_reiver_4_sco" overrideParent="True" />
 								<string name="marker_name_parent" value="MetaRig_RArmPalmSocket" />
 							</template_reference>
 							<group name="heading">

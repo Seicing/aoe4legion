@@ -489,7 +489,7 @@
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\upgrade_ext" List.ItemID="-57558359" List.ParentItemID="-57558359">
 			<list name="standard_upgrades">
-				<instance_reference name="upgrade" value="upgrade\races\common\upgrade_folkvapn" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-1593482439" List.ListAction="Append" />
+				<instance_reference name="upgrade" value="upgrade\races\common\upgrade_folkvapn_vik" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-1593482439" List.ListAction="Append" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\tier_ext" List.ItemID="-353647434" List.ListAction="Append">

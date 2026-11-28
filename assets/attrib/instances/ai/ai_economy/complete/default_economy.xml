@@ -3998,128 +3998,128 @@
 			</template_reference>
 			<template_reference name="production_group" value="ai\economy\production_group" comment="Anti building siege" List.ItemID="-89831771">
 				<list name="members">
-					<instance_reference name="member" value="sbps\races\abbasid\unit_bombard_4_abb" List.ItemID="887696172" />
-					<instance_reference name="member" value="sbps\races\sultanate\unit_bombard_4_sul" List.ItemID="1615365379" />
-					<instance_reference name="member" value="sbps\races\rus\unit_bombard_4_rus" List.ItemID="1371680306" />
-					<instance_reference name="member" value="sbps\races\chinese\unit_bombard_4_chi" List.ItemID="-710459748" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_bombard_4_mon" List.ItemID="-1923172843" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_bombard_4_double_mon" List.ItemID="-1256105012" />
-					<instance_reference name="member" value="sbps\races\english\unit_bombard_4_eng" List.ItemID="957379229" />
-					<instance_reference name="member" value="sbps\races\hre\unit_bombard_4_hre" List.ItemID="2007536192" />
-					<instance_reference name="member" value="sbps\races\sultanate\unit_cannon_4_sul" List.ItemID="1293678838" />
-					<instance_reference name="member" value="sbps\races\rus\unit_cannon_4_rus" List.ItemID="496839939" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_cannon_4_mon" List.ItemID="-1503170466" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_cannon_4_double_mon" List.ItemID="1186422517" />
-					<instance_reference name="member" value="sbps\races\french\unit_cannon_4_fre" List.ItemID="1719509433" />
-					<instance_reference name="member" value="sbps\races\english\unit_cannon_4_eng" List.ItemID="-81816186" />
-					<instance_reference name="member" value="sbps\races\french\royal_artillery\unit_cannon_4_royal_fre" List.ItemID="511565989" />
-					<instance_reference name="member" value="sbps\races\abbasid\unit_trebuchet_4_cw_abb" List.ItemID="1678166805" />
-					<instance_reference name="member" value="sbps\races\chinese\clocktower\unit_bombard_4_clocktower_chi" List.ItemID="-803566412" />
-					<instance_reference name="member" value="sbps\races\chinese\clocktower\unit_trebuchet_4_cw_clocktower_chi" List.ItemID="-757805820" />
-					<instance_reference name="member" value="sbps\races\chinese\unit_trebuchet_4_cw_chi" List.ItemID="-428536749" />
-					<instance_reference name="member" value="sbps\races\english\unit_trebuchet_4_cw_eng" List.ItemID="-1558358865" />
-					<instance_reference name="member" value="sbps\races\french\unit_trebuchet_4_cw_fre" List.ItemID="721044792" />
-					<instance_reference name="member" value="sbps\races\hre\unit_trebuchet_4_cw_hre" List.ItemID="1765132741" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_trebuchet_4_tr_double_mon" List.ItemID="544080170" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_trebuchet_4_tr_field_construct_mon" List.ItemID="1209837517" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_trebuchet_4_tr_mon" List.ItemID="-575545540" />
-					<instance_reference name="member" value="sbps\races\rus\unit_trebuchet_4_cw_rus" List.ItemID="-1388756551" />
-					<instance_reference name="member" value="sbps\races\sultanate\unit_trebuchet_4_cw_sul" List.ItemID="1677680204" />
-					<instance_reference name="member" value="ebps\races\abbasid\units\unit_ram_3_abb" List.ItemID="-1800941865" />
-					<instance_reference name="member" value="ebps\races\chinese\units\unit_ram_3_chi" List.ItemID="-2133621755" />
-					<instance_reference name="member" value="ebps\races\english\units\unit_ram_3_eng" List.ItemID="2044216479" />
-					<instance_reference name="member" value="ebps\races\french\units\unit_ram_3_fre" List.ItemID="2015550298" />
-					<instance_reference name="member" value="ebps\races\hre\units\unit_ram_3_hre" List.ItemID="591866314" />
-					<instance_reference name="member" value="ebps\races\mongol\units\unit_ram_3_mon" List.ItemID="542166625" />
-					<instance_reference name="member" value="ebps\races\rus\units\unit_ram_3_rus" List.ItemID="1509735748" />
-					<instance_reference name="member" value="ebps\races\sultanate\units\unit_ram_3_sul" List.ItemID="-1349264940" />
-					<instance_reference name="member" value="ebps\races\ottoman\units\unit_ram_3_ott" List.ItemID="-1663427415" />
-					<instance_reference name="member" value="ebps\races\malian\units\unit_ram_3_mal" List.ItemID="328534745" />
-					<instance_reference name="member" value="sbps\races\malian\unit_trebuchet_4_cw_mal" List.ItemID="-630220470" />
-					<instance_reference name="member" value="sbps\races\malian\unit_bombard_4_mal" List.ItemID="-2076756102" />
-					<instance_reference name="member" value="sbps\races\ottoman\unit_trebuchet_4_cw_ott" List.ItemID="-549582926" />
-					<instance_reference name="member" value="sbps\races\abbasid\unit_workshop_ram_3_abb" List.ItemID="-1384496630" />
-					<instance_reference name="member" value="sbps\races\chinese\unit_workshop_ram_3_chi" List.ItemID="1469829981" />
-					<instance_reference name="member" value="sbps\races\english\unit_workshop_ram_3_eng" List.ItemID="-433570905" />
-					<instance_reference name="member" value="sbps\races\french\unit_workshop_ram_3_fre" List.ItemID="909304621" />
-					<instance_reference name="member" value="sbps\races\hre\unit_workshop_ram_3_hre" List.ItemID="705717592" />
-					<instance_reference name="member" value="sbps\races\malian\unit_workshop_ram_3_mal" List.ItemID="-1895517629" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_workshop_ram_3_double_mon" List.ItemID="-1604108492" />
-					<instance_reference name="member" value="sbps\races\mongol\unit_workshop_ram_3_mon" List.ItemID="-485189716" />
-					<instance_reference name="member" value="sbps\races\ottoman\unit_workshop_ram_3_ott" List.ItemID="-1993959941" />
-					<instance_reference name="member" value="sbps\races\rus\unit_workshop_ram_3_rus" List.ItemID="52936277" />
-					<instance_reference name="member" value="sbps\races\sultanate\unit_workshop_ram_3_sul" List.ItemID="-1323609778" />
-					<instance_reference name="member" value="sbps\races\byzantine\mercenaries\set_landmark_siege\unit_cannon_4_royal_merc_byz" List.ItemID="1055922312" />
-					<instance_reference name="member" value="sbps\races\byzantine\mercenaries\set_landmark_siege\unit_khaganate_great_trebuchet_merc_byz" List.ItemID="-1299861313" />
-					<instance_reference name="member" value="sbps\races\byzantine\unit_bombard_4_byz" List.ItemID="-1485934408" />
-					<instance_reference name="member" value="sbps\races\byzantine\unit_trebuchet_4_cw_byz" List.ItemID="-1496047713" />
-					<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_3_byz" List.ItemID="2087021096" />
-					<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_fire_3_byz" List.ItemID="-230212851" />
-					<instance_reference name="member" value="ebps\races\japanese\units\unit_ram_3_jpn" List.ItemID="180593712" />
-					<instance_reference name="member" value="sbps\races\japanese\unit_bombard_4_jpn" List.ItemID="164123807" />
-					<instance_reference name="member" value="sbps\races\japanese\unit_trebuchet_4_cw_jpn" List.ItemID="-37741413" />
-					<instance_reference name="member" value="sbps\races\byzantine\unit_ram_fire_3_byz" List.ItemID="-674171761" />
-					<instance_reference name="member" value="sbps\races\japanese\unit_ram_3_jpn" List.ItemID="-821901197" />
-					<instance_reference name="member" value="sbps\races\abbasid_ha_01\unit_bombard_4_abb_ha_01" List.ItemID="-1268046815" />
-					<instance_reference name="member" value="ebps\races\abbasid_ha_01\units\unit_ram_3_abb_ha_01" List.ItemID="1376258607" />
-					<instance_reference name="member" value="sbps\races\abbasid_ha_01\unit_trebuchet_4_cw_abb_ha_01" List.ItemID="-1865515698" />
-					<instance_reference name="member" value="sbps\races\chinese_ha_01\unit_bombard_4_chi_ha_01" List.ItemID="1453114403" />
-					<instance_reference name="member" value="sbps\races\chinese_ha_01\unit_trebuchet_4_cw_chi_ha_01" List.ItemID="-1913363611" />
-					<instance_reference name="member" value="sbps\races\byzantine\unit_workshop_fire_ram_3_byz" List.ItemID="2037921190" />
-					<instance_reference name="member" value="sbps\races\japanese\unit_workshop_ram_3_jpn" List.ItemID="1833513974" />
-					<instance_reference name="member" value="ebps\races\hre_ha_01\units\unit_ram_3_hre_ha_01" List.ItemID="-1005716859" />
-					<instance_reference name="member" value="ebps\races\chinese_ha_01\units\unit_ram_3_chi_ha_01" List.ItemID="1277506404" />
-					<instance_reference name="member" value="sbps\races\hre_ha_01\unit_bombard_4_hre_ha_01" List.ItemID="1246471973" />
-					<instance_reference name="member" value="sbps\races\hre_ha_01\unit_trebuchet_4_cw_hre_ha_01" List.ItemID="2103185217" />
-					<instance_reference name="member" value="sbps\races\french_ha_01\unit_bombard_4_fre_ha_01" List.ItemID="37275697" />
-					<instance_reference name="member" value="sbps\races\french_ha_01\unit_cannon_4_fre_ha_01" List.ItemID="807232407" />
-					<instance_reference name="member" value="sbps\races\french_ha_01\unit_trebuchet_4_cw_fre_ha_01" List.ItemID="-104117112" />
-					<instance_reference name="member" value="sbps\races\japanese\tanegashima_spawn\unit_bombard_tanegashima_4_jpn" List.ItemID="188392214" />
-					<instance_reference name="member" value="sbps\races\french_ha_01\royal_artillery\unit_cannon_4_royal_fre_ha_01" List.ItemID="1818199192" />
-					<instance_reference name="member" value="sbps\races\abbasid_ha_01\unit_workshop_ram_3_abb_ha_01" List.ItemID="8927819" />
-					<instance_reference name="member" value="sbps\races\chinese_ha_01\unit_workshop_ram_3_chi_ha_01" List.ItemID="-1459946057" />
-					<instance_reference name="member" value="sbps\races\french_ha_01\unit_workshop_ram_3_fre_ha_01" List.ItemID="-505457981" />
-					<instance_reference name="member" value="sbps\races\hre_ha_01\unit_workshop_ram_3_hre_ha_01" List.ItemID="-90773747" />
-					<instance_reference name="member" value="ebps\races\mongol\units\unit_trebuchet_4_cw_field_construct_mon" List.ItemID="-1853930567" />
-					<instance_reference name="member" value="ebps\races\mongol\units\unit_trebuchet_4_tr_field_construct_mon" List.ItemID="-946106296" />
-					<instance_reference name="member" value="sbps\races\chinese\clocktower\unit_ram_3_clocktower_chi" List.ItemID="-2061635630" />
-					<instance_reference name="member" value="ebps\races\templar\units\siege\unit_ram_3_tem" List.ItemID="-1886366563" />
-					<instance_reference name="member" value="ebps\races\lancaster\units\unit_siege_ram_3_lan" List.ItemID="152700892" />
-					<instance_reference name="member" value="sbps\races\lancaster\unit_siege_bombard_4_lan" List.ItemID="-79638151" />
-					<instance_reference name="member" value="sbps\races\lancaster\unit_siege_trebuchet_4_cw_lan" List.ItemID="1146819975" />
-					<instance_reference name="member" value="sbps\races\templar\siege\unit_trebuchet_4_cw_tem" List.ItemID="18678678" />
-					<instance_reference name="member" value="ebps\races\byzantine\units\unit_workshop_fire_ram_3_byz" List.ItemID="-2109392935" />
-					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_trebuchet_4_cw_sul_ha_tug" List.ItemID="1242341646" />
-					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_bombard_4_sul_ha_tug" List.ItemID="790068666" />
-					<instance_reference name="member" value="sbps\races\sultanate\unit_handcannon_4_sul" List.ItemID="-1136866583" />
-					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_workshop_ram_3_sul_ha_tug" List.ItemID="1598879984" />
-					<instance_reference name="member" value="ebps\races\japanese_ha_sen\units\unit_ram_3_jpn_ha_sen" List.ItemID="1090264581" />
-					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_trebuchet_4_cw_jpn_ha_sen" List.ItemID="1380473303" />
-					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_workshop_ram_3_jpn_ha_sen" List.ItemID="606940065" />
-					<instance_reference name="member" value="ebps\races\sultanate_ha_tug\units\unit_ram_3_sul_ha_tug" List.ItemID="-1710369188" />
-					<instance_reference name="member" value="ebps\races\mongol_ha_gol\units\unit_ram_3_mon_ha_gol" List.ItemID="1651904408" />
-					<instance_reference name="member" value="sbps\races\byzantine_ha_mac\unit_ram_3_byz_ha_mac" List.ItemID="-2122033952" />
-					<instance_reference name="member" value="sbps\races\byzantine_ha_mac\unit_trebuchet_4_cw_byz_ha_mac" List.ItemID="-548186140" />
-					<instance_reference name="member" value="sbps\races\mongol_ha_gol\unit_ram_3_mon_ha_gol" List.ItemID="-719136300" />
-					<instance_reference name="member" value="ebps\races\sultanate_ha_tug\units\unit_war_elephant_tower_handcannoneer_4_sul_ha_tug" List.ItemID="-764955862" />
-					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_ram_3_sul_ha_tug" List.ItemID="1888385402" />
-					<instance_reference name="member" value="ebps\races\japanese_ha_sen\units\unit_bombard_4_jpn_ha_sen" List.ItemID="2123495456" />
-					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_ram_3_jpn_ha_sen" List.ItemID="-1587191096" />
-					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_bombard_4_jpn_ha_sen" List.ItemID="2065388901" />
-					<instance_reference name="member" value="sbps\races\byzantine_ha_mac\unit_ram_fire_3_byz_ha_mac" List.ItemID="431391998" />
-					<instance_reference name="member" value="sbps\races\mongol_ha_gol\unit_trebuchet_4_tr_mon_ha_gol" List.ItemID="-117042767" />
-					<instance_reference name="member" value="sbps\races\mongol_ha_gol\unit_bombard_4_mon_ha_gol" List.ItemID="419074208" />
-					<instance_reference name="member" value="sbps\races\mongol_ha_gol\stone_armies\unit_stone_trebuchet_4_tr_mon_ha_gol" List.ItemID="-1242118213" />
-					<instance_reference name="member" value="sbps\races\jin_dynasty\siege\unit_trebuchet_4_tr_jin" List.ItemID="221026292" />
-					<instance_reference name="member" value="sbps\races\jin_dynasty\siege\unit_workshop_ram_2_jin" List.ItemID="1978506919" />
-					<instance_reference name="member" value="ebps\races\jin_dynasty\units\siege\unit_ram_2_jin" List.ItemID="-1085033578" />
-					<instance_reference name="member" value="sbps\races\jin_dynasty\siege\unit_bombard_4_jin" List.ItemID="861574872" />
-					<instance_reference name="member" value="sbps\races\vikings\unit_trebuchet_4_cw_vik" List.ItemID="-731312846" />
-					<instance_reference name="member" value="sbps\races\vikings\unit_workshop_ram_3_vik" List.ItemID="-480432392" />
-					<instance_reference name="member" value="sbps\races\scots\unit_workshop_ram_3_sco" List.ItemID="-578178841" />
-					<instance_reference name="member" value="sbps\races\scots\unit_trebuchet_4_cw_sco" List.ItemID="864954549" />
-					<instance_reference name="member" value="sbps\races\scots\unit_ram_3_sco" List.ItemID="-544539579" />
-					<instance_reference name="member" value="sbps\races\vikings\unit_ram_3_vik" List.ItemID="-52297143" />
+					<instance_reference name="member" value="sbps\races\abbasid\unit_bombard_4_abb" List.ItemID="-1616813695" />
+					<instance_reference name="member" value="sbps\races\sultanate\unit_bombard_4_sul" List.ItemID="-1812568945" />
+					<instance_reference name="member" value="sbps\races\rus\unit_bombard_4_rus" List.ItemID="2058224756" />
+					<instance_reference name="member" value="sbps\races\chinese\unit_bombard_4_chi" List.ItemID="857837159" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_bombard_4_mon" List.ItemID="-1659757890" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_bombard_4_double_mon" List.ItemID="-927836423" />
+					<instance_reference name="member" value="sbps\races\english\unit_bombard_4_eng" List.ItemID="760535942" />
+					<instance_reference name="member" value="sbps\races\hre\unit_bombard_4_hre" List.ItemID="-1928146776" />
+					<instance_reference name="member" value="sbps\races\sultanate\unit_cannon_4_sul" List.ItemID="1290635295" />
+					<instance_reference name="member" value="sbps\races\rus\unit_cannon_4_rus" List.ItemID="746813471" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_cannon_4_mon" List.ItemID="617110584" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_cannon_4_double_mon" List.ItemID="1864385282" />
+					<instance_reference name="member" value="sbps\races\french\unit_cannon_4_fre" List.ItemID="-190078064" />
+					<instance_reference name="member" value="sbps\races\english\unit_cannon_4_eng" List.ItemID="-1936014426" />
+					<instance_reference name="member" value="sbps\races\french\royal_artillery\unit_cannon_4_royal_fre" List.ItemID="1864840392" />
+					<instance_reference name="member" value="sbps\races\abbasid\unit_trebuchet_4_cw_abb" List.ItemID="1445212409" />
+					<instance_reference name="member" value="sbps\races\chinese\clocktower\unit_bombard_4_clocktower_chi" List.ItemID="911351372" />
+					<instance_reference name="member" value="sbps\races\chinese\clocktower\unit_trebuchet_4_cw_clocktower_chi" List.ItemID="-1565368743" />
+					<instance_reference name="member" value="sbps\races\chinese\unit_trebuchet_4_cw_chi" List.ItemID="-707312220" />
+					<instance_reference name="member" value="sbps\races\english\unit_trebuchet_4_cw_eng" List.ItemID="1854433777" />
+					<instance_reference name="member" value="sbps\races\french\unit_trebuchet_4_cw_fre" List.ItemID="-1318447948" />
+					<instance_reference name="member" value="sbps\races\hre\unit_trebuchet_4_cw_hre" List.ItemID="1044141254" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_trebuchet_4_tr_double_mon" List.ItemID="1333907680" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_trebuchet_4_tr_field_construct_mon" List.ItemID="390209811" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_trebuchet_4_tr_mon" List.ItemID="702696864" />
+					<instance_reference name="member" value="sbps\races\rus\unit_trebuchet_4_cw_rus" List.ItemID="518865867" />
+					<instance_reference name="member" value="sbps\races\sultanate\unit_trebuchet_4_cw_sul" List.ItemID="-77569948" />
+					<instance_reference name="member" value="ebps\races\abbasid\units\unit_ram_3_abb" List.ItemID="724896593" />
+					<instance_reference name="member" value="ebps\races\chinese\units\unit_ram_3_chi" List.ItemID="-748644328" />
+					<instance_reference name="member" value="ebps\races\english\units\unit_ram_3_eng" List.ItemID="1515960618" />
+					<instance_reference name="member" value="ebps\races\french\units\unit_ram_3_fre" List.ItemID="-1078536934" />
+					<instance_reference name="member" value="ebps\races\hre\units\unit_ram_3_hre" List.ItemID="42105413" />
+					<instance_reference name="member" value="ebps\races\mongol\units\unit_ram_3_mon" List.ItemID="-9797873" />
+					<instance_reference name="member" value="ebps\races\rus\units\unit_ram_3_rus" List.ItemID="250131192" />
+					<instance_reference name="member" value="ebps\races\sultanate\units\unit_ram_3_sul" List.ItemID="482742916" />
+					<instance_reference name="member" value="ebps\races\ottoman\units\unit_ram_3_ott" List.ItemID="1539093171" />
+					<instance_reference name="member" value="ebps\races\malian\units\unit_ram_3_mal" List.ItemID="1569781260" />
+					<instance_reference name="member" value="sbps\races\malian\unit_trebuchet_4_cw_mal" List.ItemID="-128728250" />
+					<instance_reference name="member" value="sbps\races\malian\unit_bombard_4_mal" List.ItemID="1089299781" />
+					<instance_reference name="member" value="sbps\races\ottoman\unit_trebuchet_4_cw_ott" List.ItemID="1869807204" />
+					<instance_reference name="member" value="sbps\races\abbasid\unit_workshop_ram_3_abb" List.ItemID="-79022476" />
+					<instance_reference name="member" value="sbps\races\chinese\unit_workshop_ram_3_chi" List.ItemID="-586206709" />
+					<instance_reference name="member" value="sbps\races\english\unit_workshop_ram_3_eng" List.ItemID="-478665470" />
+					<instance_reference name="member" value="sbps\races\french\unit_workshop_ram_3_fre" List.ItemID="-1531184780" />
+					<instance_reference name="member" value="sbps\races\hre\unit_workshop_ram_3_hre" List.ItemID="644940426" />
+					<instance_reference name="member" value="sbps\races\malian\unit_workshop_ram_3_mal" List.ItemID="-551788319" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_workshop_ram_3_double_mon" List.ItemID="-38160058" />
+					<instance_reference name="member" value="sbps\races\mongol\unit_workshop_ram_3_mon" List.ItemID="728530957" />
+					<instance_reference name="member" value="sbps\races\ottoman\unit_workshop_ram_3_ott" List.ItemID="1310978556" />
+					<instance_reference name="member" value="sbps\races\rus\unit_workshop_ram_3_rus" List.ItemID="-1699636970" />
+					<instance_reference name="member" value="sbps\races\sultanate\unit_workshop_ram_3_sul" List.ItemID="-1636706418" />
+					<instance_reference name="member" value="sbps\races\byzantine\mercenaries\set_landmark_siege\unit_cannon_4_royal_merc_byz" List.ItemID="295670010" />
+					<instance_reference name="member" value="sbps\races\byzantine\mercenaries\set_landmark_siege\unit_khaganate_great_trebuchet_merc_byz" List.ItemID="-1619904271" />
+					<instance_reference name="member" value="sbps\races\byzantine\unit_bombard_4_byz" List.ItemID="-1955158828" />
+					<instance_reference name="member" value="sbps\races\byzantine\unit_trebuchet_4_cw_byz" List.ItemID="1787543781" />
+					<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_3_byz" List.ItemID="1767516423" />
+					<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_fire_3_byz" List.ItemID="1430594711" />
+					<instance_reference name="member" value="ebps\races\japanese\units\unit_ram_3_jpn" List.ItemID="-1405074120" />
+					<instance_reference name="member" value="sbps\races\japanese\unit_bombard_4_jpn" List.ItemID="551524509" />
+					<instance_reference name="member" value="sbps\races\japanese\unit_trebuchet_4_cw_jpn" List.ItemID="1331856281" />
+					<instance_reference name="member" value="sbps\races\byzantine\unit_ram_fire_3_byz" List.ItemID="-641248262" />
+					<instance_reference name="member" value="sbps\races\japanese\unit_ram_3_jpn" List.ItemID="-59932998" />
+					<instance_reference name="member" value="sbps\races\abbasid_ha_01\unit_bombard_4_abb_ha_01" List.ItemID="159365626" />
+					<instance_reference name="member" value="ebps\races\abbasid_ha_01\units\unit_ram_3_abb_ha_01" List.ItemID="164214808" />
+					<instance_reference name="member" value="sbps\races\abbasid_ha_01\unit_trebuchet_4_cw_abb_ha_01" List.ItemID="1819424371" />
+					<instance_reference name="member" value="sbps\races\chinese_ha_01\unit_bombard_4_chi_ha_01" List.ItemID="-1619885599" />
+					<instance_reference name="member" value="sbps\races\chinese_ha_01\unit_trebuchet_4_cw_chi_ha_01" List.ItemID="-1311782506" />
+					<instance_reference name="member" value="sbps\races\byzantine\unit_workshop_fire_ram_3_byz" List.ItemID="1570247280" />
+					<instance_reference name="member" value="sbps\races\japanese\unit_workshop_ram_3_jpn" List.ItemID="-451192470" />
+					<instance_reference name="member" value="ebps\races\hre_ha_01\units\unit_ram_3_hre_ha_01" List.ItemID="1996837587" />
+					<instance_reference name="member" value="ebps\races\chinese_ha_01\units\unit_ram_3_chi_ha_01" List.ItemID="-464927826" />
+					<instance_reference name="member" value="sbps\races\hre_ha_01\unit_bombard_4_hre_ha_01" List.ItemID="1761559735" />
+					<instance_reference name="member" value="sbps\races\hre_ha_01\unit_trebuchet_4_cw_hre_ha_01" List.ItemID="1075449622" />
+					<instance_reference name="member" value="sbps\races\french_ha_01\unit_bombard_4_fre_ha_01" List.ItemID="1451780497" />
+					<instance_reference name="member" value="sbps\races\french_ha_01\unit_cannon_4_fre_ha_01" List.ItemID="524084238" />
+					<instance_reference name="member" value="sbps\races\french_ha_01\unit_trebuchet_4_cw_fre_ha_01" List.ItemID="-2095802027" />
+					<instance_reference name="member" value="sbps\races\japanese\tanegashima_spawn\unit_bombard_tanegashima_4_jpn" List.ItemID="-557938190" />
+					<instance_reference name="member" value="sbps\races\french_ha_01\royal_artillery\unit_cannon_4_royal_fre_ha_01" List.ItemID="1209166962" />
+					<instance_reference name="member" value="sbps\races\abbasid_ha_01\unit_workshop_ram_3_abb_ha_01" List.ItemID="177590648" />
+					<instance_reference name="member" value="sbps\races\chinese_ha_01\unit_workshop_ram_3_chi_ha_01" List.ItemID="-1200730175" />
+					<instance_reference name="member" value="sbps\races\french_ha_01\unit_workshop_ram_3_fre_ha_01" List.ItemID="-1342416890" />
+					<instance_reference name="member" value="sbps\races\hre_ha_01\unit_workshop_ram_3_hre_ha_01" List.ItemID="527439892" />
+					<instance_reference name="member" value="ebps\races\mongol\units\unit_trebuchet_4_cw_field_construct_mon" List.ItemID="1033082582" />
+					<instance_reference name="member" value="ebps\races\mongol\units\unit_trebuchet_4_tr_field_construct_mon" List.ItemID="1039732269" />
+					<instance_reference name="member" value="sbps\races\chinese\clocktower\unit_ram_3_clocktower_chi" List.ItemID="1588776354" />
+					<instance_reference name="member" value="ebps\races\templar\units\siege\unit_ram_3_tem" List.ItemID="848815845" />
+					<instance_reference name="member" value="ebps\races\lancaster\units\unit_siege_ram_3_lan" List.ItemID="-1040624660" />
+					<instance_reference name="member" value="sbps\races\lancaster\unit_siege_bombard_4_lan" List.ItemID="1168809880" />
+					<instance_reference name="member" value="sbps\races\lancaster\unit_siege_trebuchet_4_cw_lan" List.ItemID="129345778" />
+					<instance_reference name="member" value="sbps\races\templar\siege\unit_trebuchet_4_cw_tem" List.ItemID="1216177357" />
+					<instance_reference name="member" value="ebps\races\byzantine\units\unit_workshop_fire_ram_3_byz" List.ItemID="1114403404" />
+					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_trebuchet_4_cw_sul_ha_tug" List.ItemID="-862900396" />
+					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_bombard_4_sul_ha_tug" List.ItemID="1192099805" />
+					<instance_reference name="member" value="sbps\races\sultanate\unit_handcannon_4_sul" List.ItemID="1998630284" />
+					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_workshop_ram_3_sul_ha_tug" List.ItemID="-579895070" />
+					<instance_reference name="member" value="ebps\races\japanese_ha_sen\units\unit_ram_3_jpn_ha_sen" List.ItemID="-1513492440" />
+					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_trebuchet_4_cw_jpn_ha_sen" List.ItemID="-580294745" />
+					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_workshop_ram_3_jpn_ha_sen" List.ItemID="-1704723095" />
+					<instance_reference name="member" value="ebps\races\sultanate_ha_tug\units\unit_ram_3_sul_ha_tug" List.ItemID="-843378152" />
+					<instance_reference name="member" value="ebps\races\mongol_ha_gol\units\unit_ram_3_mon_ha_gol" List.ItemID="-1838478977" />
+					<instance_reference name="member" value="sbps\races\byzantine_ha_mac\unit_ram_3_byz_ha_mac" List.ItemID="-113044685" />
+					<instance_reference name="member" value="sbps\races\byzantine_ha_mac\unit_trebuchet_4_cw_byz_ha_mac" List.ItemID="-533409290" />
+					<instance_reference name="member" value="sbps\races\mongol_ha_gol\unit_ram_3_mon_ha_gol" List.ItemID="-1788527384" />
+					<instance_reference name="member" value="ebps\races\sultanate_ha_tug\units\unit_war_elephant_tower_handcannoneer_4_sul_ha_tug" List.ItemID="-1351094767" />
+					<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_ram_3_sul_ha_tug" List.ItemID="45178067" />
+					<instance_reference name="member" value="ebps\races\japanese_ha_sen\units\unit_bombard_4_jpn_ha_sen" List.ItemID="-381165751" />
+					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_ram_3_jpn_ha_sen" List.ItemID="352759855" />
+					<instance_reference name="member" value="sbps\races\japanese_ha_sen\unit_bombard_4_jpn_ha_sen" List.ItemID="-1077128496" />
+					<instance_reference name="member" value="sbps\races\byzantine_ha_mac\unit_ram_fire_3_byz_ha_mac" List.ItemID="1709014977" />
+					<instance_reference name="member" value="sbps\races\mongol_ha_gol\unit_trebuchet_4_tr_mon_ha_gol" List.ItemID="615535346" />
+					<instance_reference name="member" value="sbps\races\mongol_ha_gol\unit_bombard_4_mon_ha_gol" List.ItemID="-805825414" />
+					<instance_reference name="member" value="sbps\races\mongol_ha_gol\stone_armies\unit_stone_trebuchet_4_tr_mon_ha_gol" List.ItemID="802444957" />
+					<instance_reference name="member" value="sbps\races\jin_dynasty\siege\unit_trebuchet_4_tr_jin" List.ItemID="819644381" />
+					<instance_reference name="member" value="sbps\races\jin_dynasty\siege\unit_workshop_ram_2_jin" List.ItemID="1968586104" />
+					<instance_reference name="member" value="ebps\races\jin_dynasty\units\siege\unit_ram_2_jin" List.ItemID="-1086759229" />
+					<instance_reference name="member" value="sbps\races\jin_dynasty\siege\unit_bombard_4_jin" List.ItemID="-823599269" />
+					<instance_reference name="member" value="sbps\races\vikings\unit_trebuchet_4_cw_vik" List.ItemID="-741114612" />
+					<instance_reference name="member" value="sbps\races\vikings\unit_workshop_ram_3_vik" List.ItemID="-914682098" />
+					<instance_reference name="member" value="sbps\races\scots\unit_workshop_ram_3_sco" List.ItemID="789047166" />
+					<instance_reference name="member" value="sbps\races\scots\unit_trebuchet_4_cw_sco" List.ItemID="1579099565" />
+					<instance_reference name="member" value="sbps\races\scots\unit_ram_3_sco" List.ItemID="-238215178" />
+					<instance_reference name="member" value="sbps\races\vikings\unit_ram_3_vik" List.ItemID="-1851647151" />
 				</list>
 				<float name="base_scale" value="600" />
 				<float name="minimum_score_to_produce" value="100" />
@@ -5218,10 +5218,10 @@
 			</template_reference>
 			<template_reference name="production_group" value="ai\economy\production_group" comment="Ottoman Imperial Council Econ Upgrades&#xD;&#xA;" List.ItemID="-1842863029">
 				<list name="members">
-					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_imperial_trader_capacity_ott" List.ItemID="675444507" />
-					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_trader_bonus_castle_ott" List.ItemID="1962096425" />
-					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_anatolian_hills_ott" List.ItemID="-1778906742" />
-					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_imperial_pax_ottomana_ott" List.ItemID="661858120" />
+					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_imperial_trader_capacity_ott" List.ItemID="-357049788" />
+					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_trader_bonus_castle_ott" List.ItemID="-1496824450" />
+					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_anatolian_hills_ott" List.ItemID="-1720461868" />
+					<instance_reference name="member" value="upgrade\races\ottoman\research\upgrade_imperial_pax_ottomana_ott" List.ItemID="1810695223" />
 				</list>
 				<float name="base_scale" value="1000" />
 				<float name="minimum_score_to_produce" value="1" />
@@ -6173,12 +6173,12 @@
 					<instance_reference name="member" value="upgrade\races\english\research\upgrade_ranged_longbow_damage_eng" mod="67987bbc33214c57b0617d9356614825" List.ItemID="1046330465" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_drilling_abb" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-57862989" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_fortheunion_rus" mod="67987bbc33214c57b0617d9356614825" List.ItemID="1097379705" />
-					<instance_reference name="member" value="upgrade\races\common\upgrade_gunpowder_empire" mod="67987bbc33214c57b0617d9356614825" List.ItemID="1967953682" />
+					<instance_reference name="member" value="upgrade\races\common\upgrade_gunpowder_empire_sul" mod="67987bbc33214c57b0617d9356614825" List.ItemID="1967953682" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_logistics_mon" mod="67987bbc33214c57b0617d9356614825" List.ItemID="1387896365" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_shogunate_jpn" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-468439700" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_tontgui_mal" mod="67987bbc33214c57b0617d9356614825" List.ItemID="1460060802" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_warrior_code_chi" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-584061340" />
-					<instance_reference name="member" value="upgrade\races\common\upgrade_logothetes_system" mod="67987bbc33214c57b0617d9356614825" List.ItemID="698884305" />
+					<instance_reference name="member" value="upgrade\races\common\upgrade_logothetes_system_byz" mod="67987bbc33214c57b0617d9356614825" List.ItemID="698884305" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_infantry_marching_drills_kcr" mod="67987bbc33214c57b0617d9356614825" List.ItemID="443069424" />
 					<instance_reference name="member" value="upgrade\races\common\upgrade_the_last_stand_jin" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-372365331" />
 				</list>
@@ -12827,7 +12827,7 @@
 						<instance_reference name="member" value="sbps\races\byzantine\unit_bombard_4_byz" List.ItemID="530364212" />
 						<instance_reference name="member" value="sbps\races\byzantine\unit_trebuchet_4_cw_byz" List.ItemID="-153921672" />
 						<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_3_byz" List.ItemID="1941998749" />
-						<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_fire_3_byz" List.ItemID="-709878678" />
+						<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_fire_3_byz" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-709878678" />
 						<instance_reference name="member" value="ebps\races\japanese\units\unit_ram_3_jpn" List.ItemID="-241924917" />
 						<instance_reference name="member" value="sbps\races\japanese\unit_bombard_4_jpn" List.ItemID="-1948114543" />
 						<instance_reference name="member" value="sbps\races\japanese\unit_trebuchet_4_cw_jpn" List.ItemID="1382847352" />
@@ -18066,7 +18066,7 @@
 						<instance_reference name="member" value="sbps\races\byzantine\unit_bombard_4_byz" List.ItemID="-76478358" />
 						<instance_reference name="member" value="sbps\races\byzantine\unit_trebuchet_4_cw_byz" List.ItemID="-949808327" />
 						<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_3_byz" List.ItemID="683559577" />
-						<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_fire_3_byz" List.ItemID="-846324429" />
+						<instance_reference name="member" value="ebps\races\byzantine\units\unit_ram_fire_3_byz" mod="67987bbc33214c57b0617d9356614825" List.ItemID="-846324429" />
 						<instance_reference name="member" value="ebps\races\japanese\units\unit_ram_3_jpn" List.ItemID="2116253245" />
 						<instance_reference name="member" value="sbps\races\japanese\unit_bombard_4_jpn" List.ItemID="1242667968" />
 						<instance_reference name="member" value="sbps\races\japanese\unit_trebuchet_4_cw_jpn" List.ItemID="-2023006048" />
@@ -18100,7 +18100,7 @@
 						<instance_reference name="member" value="sbps\races\lancaster\unit_siege_bombard_4_lan" List.ItemID="-1460099615" />
 						<instance_reference name="member" value="sbps\races\lancaster\unit_siege_trebuchet_4_cw_lan" List.ItemID="-1135413457" />
 						<instance_reference name="member" value="sbps\races\templar\siege\unit_trebuchet_4_cw_tem" List.ItemID="1038502729" />
-						<instance_reference name="member" value="ebps\races\byzantine\units\unit_workshop_fire_ram_3_byz" List.ItemID="698244424" />
+						<instance_reference name="member" value="ebps\races\byzantine\units\unit_workshop_fire_ram_3_byz" mod="67987bbc33214c57b0617d9356614825" List.ItemID="698244424" />
 						<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_trebuchet_4_cw_sul_ha_tug" List.ItemID="562003678" />
 						<instance_reference name="member" value="sbps\races\sultanate_ha_tug\unit_bombard_4_sul_ha_tug" List.ItemID="1713569967" />
 						<instance_reference name="member" value="sbps\races\sultanate\unit_handcannon_4_sul" List.ItemID="-2016635947" />

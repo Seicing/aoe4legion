@@ -140,7 +140,7 @@
 				<instance_reference name="upgrade" value="upgrade\races\common\research\upgrade_keep_springald" List.ItemID="594898477" List.ParentItemID="-2017451718" />
 				<instance_reference name="upgrade" value="upgrade\races\common\research\upgrade_keep_cannon" List.ItemID="2112614205" List.ParentItemID="-1925362588" />
 				<instance_reference name="upgrade" value="upgrade\races\common\research\economy\upgrade_tech_university_murder_holes_4" List.ItemID="1722274266" List.ParentItemID="-1836032579" />
-				<instance_reference name="upgrade" value="upgrade\races\common\upgrade_folkvapn" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="417583477" />
+				<instance_reference name="upgrade" value="upgrade\races\common\upgrade_folkvapn_vik" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" List.ItemID="417583477" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\building_presentation_ext" overrideParent="True" List.ItemID="-1064007581" List.ParentItemID="-1064007581">

@@ -222,7 +222,7 @@
 							<instance_reference name="construction_range_reticule" value="" />
 						</group>
 						<group name="construction_item" overrideParent="True" List.ItemID="1883142373">
-							<instance_reference name="ebp" value="ebps\races\byzantine_ha_mac\units\unit_ram_fire_3_byz_ha_mac" overrideParent="True" />
+							<instance_reference name="ebp" value="ebps\races\byzantine_ha_mac\units\unit_ram_fire_3_byz_ha_mac" mod="67987bbc33214c57b0617d9356614825" overrideParent="True" />
 							<group name="ui_position">
 								<int name="ui_position_row" value="1" overrideParent="True" />
 								<int name="ui_position_column" value="1" overrideParent="True" />
