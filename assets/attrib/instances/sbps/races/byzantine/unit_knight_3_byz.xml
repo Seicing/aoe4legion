@@ -35,7 +35,8 @@
 				<instance_reference name="ability" value="abilities\toggle_abilities\civ_core\core_formation_spread" List.ItemID="-1941962122" />
 				<instance_reference name="ability" value="abilities\timed_abilities\byzantine\pilgrim_flask_byz" List.ItemID="1933751199" />
 				<instance_reference name="ability" value="abilities\always_on_abilities\byzantine\auto_pilgrim_flask_byz" List.ItemID="-1828918753" />
-				<instance_reference name="ability" value="abilities\always_on_abilities\core\military_charge" List.ItemID="-1321363337" />
+				<instance_reference name="ability" value="abilities\timed_abilities\byzantine\hippodrome_triumph_byz" overrideParent="True" List.ItemID="-1321363337" />
+				<instance_reference name="ability" value="abilities\always_on_abilities\core\military_charge" overrideParent="True" List.ItemID="-315879626" />
 			</list>
 		</template_reference>
 		<template_reference name="squadexts" value="sbpextensions\squad_type_ext" List.ItemID="-528484734" List.ParentItemID="-528484734">

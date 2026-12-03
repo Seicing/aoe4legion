@@ -186,7 +186,7 @@
 		<template_reference name="exts" value="ebpextensions\construction_ext" List.ItemID="1828097256" List.ParentItemID="1828097256">
 			<group name="on_construction_complete_state_tree_refs">
 				<string name="while_construction_complete_entity_state_tree_ref" value="upgrade_greatwall_bastion_jin\construction_complete_Greatwallbastion" overrideParent="True" />
-				<string name="on_construction_complete_entity_state_tree_ref" value="spawn_training_posts_grassland_marker_jin" overrideParent="True" />
+				<string name="on_construction_complete_entity_state_tree_ref" value="" overrideParent="True" />
 			</group>
 			<bool name="show_ability_range_in_construction_item_preview" value="True" overrideParent="True" />
 			<instance_reference name="ui_range" value="ui_reticule\weapon_range" overrideParent="True" />
@@ -1918,6 +1918,7 @@
 			<group name="attack_move">
 				<float name="attack_move_targeting_range" value="30" />
 				<float name="attack_move_priority_per_distance_meter" value="-1" />
+				<bool name="attack_move_can_use_restricted_targets" value="True" />
 			</group>
 			<group name="idle_targeting">
 				<float name="idle_priority_per_angle_degree" value="-1.5" />
@@ -2034,6 +2035,8 @@
 			<bool name="right_click_garrison_always_enabled" value="False" />
 			<bool name="exclude_allied_units" value="False" />
 			<bool name="on_loaded_squad_action_tree_reapply_on_bp_conversion" value="False" />
+			<list name="additional_holds">
+			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\spawner_ext" List.ItemID="-691859369" List.ListAction="Append">
 			<instance_reference name="rally_pass_type" value="pass_types\infantry" overrideParent="True" />
@@ -2103,6 +2106,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -2177,6 +2182,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -2251,6 +2258,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -2325,6 +2334,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -2400,6 +2411,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -2474,6 +2487,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -2543,6 +2558,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
@@ -2612,6 +2629,8 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />

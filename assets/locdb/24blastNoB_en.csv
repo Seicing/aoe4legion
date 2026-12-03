@@ -475,7 +475,7 @@
 797,,,formatter,,,Unlocks Devastator for keeps.
 798,,,screen_name,,,Mediterranean Compact
 799,,,formatter,,,Unlocks Flame Thrower and Italian Mercenary for Archery Range.
-800,,,help_text,,, English Commander who can Provided Mobile Network of Citadels Aura.
+800,,,help_text,,, English Commander\r\n- Gain bonus damage from the keeps\r\n- Provided Mobile Network of Citadels Aura
 801,,,screen_name,,,Earl Marshal
 802,,,extra_text,,,Legion Commander
 803,,,screen_name,,,Darughachi System
@@ -630,7 +630,7 @@
 952,,,screen_name,,,Lancer Guards. \r\n- Absorb damage for the Legion Commander as Guards
 953,,,screen_name,,,Jomsviking
 954,,,screen_name,,,Elite Viking warriors bound by a sacred blood oath.\r\n- Absorb damage for the Legion Commander as Guards
-955,,,screen_name,,,"Lancaster Commander, Gain bonus damage from the keeps"
+955,,,screen_name,,,"Lancaster Commander\r\n- Gain bonus damage from the keeps\r\n- - Extremely high combat power"
 956,,,screen_name,,,Jarl
 957,,,screen_name,,,Ceann-cinnidh
 958,,,screen_name,,,"Skilled Warlord, can constructs Raider Camps to assemble legions\r\n- Gains increased attack speed from nearby Guards\r\n- Deals melee damage from a distance"

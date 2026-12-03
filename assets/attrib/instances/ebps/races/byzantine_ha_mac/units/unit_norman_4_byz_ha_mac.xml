@@ -42,7 +42,7 @@
 			<list name="tier_group_list">
 				<list name="tier_group" List.ItemID="-1446117106" List.ParentItemID="-1446117106">
 					<group name="tier" List.ItemID="1378609698" List.ParentItemID="1378609698">
-						<instance_reference name="attachments" value="attachments\attachment_lists\civilizations\campaign\normans\units\tier2_cavalry_horseman_nrm" overrideParent="True" />
+						<instance_reference name="attachments" value="attachments\attachment_lists\civilizations\vikings\units\tier3_cavalry_knight_vik" overrideParent="True" />
 						<template_reference name="statetree_tier_reached_actions" value="state_tree_reference_info">
 							<state_tree_node name="ActionTree_OpeningBranch" value="tier_unit_exposure_dca" overrideParent="True" />
 						</template_reference>

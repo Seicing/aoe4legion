@@ -22,7 +22,7 @@
 			</group>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\health_ext" List.ItemID="-788422057" List.ParentItemID="-788422057">
-			<float name="hitpoints" value="450" overrideParent="True" />
+			<float name="hitpoints" value="1050" overrideParent="True" />
 			<float name="regeneration" value="0.125" overrideParent="True" />
 			<bool name="regeneration_disabled" value="False" overrideParent="True" />
 		</template_reference>

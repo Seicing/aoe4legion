@@ -17,13 +17,13 @@
 		<template_reference name="exts" value="ebpextensions\cost_ext" List.ItemID="1978222223" List.ParentItemID="1978222223">
 			<group name="time_cost">
 				<enum_table name="cost">
-					<float name="food" value="120" overrideParent="True" />
+					<float name="food" value="100" overrideParent="True" />
 					<float name="gold" value="200" overrideParent="True" />
 				</enum_table>
 			</group>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\health_ext" List.ItemID="118682988" List.ParentItemID="118682988">
-			<float name="hitpoints" value="220" overrideParent="True" />
+			<float name="hitpoints" value="225" overrideParent="True" />
 			<enum_table name="armor_scaler_by_damage_type">
 				<float name="Melee" value="0" overrideParent="True" />
 				<float name="Ranged" value="0" overrideParent="True" />

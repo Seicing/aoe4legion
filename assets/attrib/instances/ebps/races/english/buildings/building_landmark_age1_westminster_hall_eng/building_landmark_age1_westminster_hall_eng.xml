@@ -35,7 +35,7 @@
 			<template_reference name="help_text_formatter" value="ui_text_formatter" overrideParent="True">
 				<list name="formatter_arguments" overrideParent="True">
 					<int name="int_value" value="100" List.ItemID="348207839" />
-					<int name="int_value" value="5" overrideParent="True" List.ItemID="-719468667" />
+					<int name="int_value" value="10" overrideParent="True" List.ItemID="-719468667" />
 				</list>
 				<locstring name="formatter" value="11246318" />
 			</template_reference>
@@ -134,7 +134,7 @@
 			</template_reference>
 			<string name="sound" value="" />
 			<string name="sound_alternative" value="" />
-			<string name="selection_group" value="" />
+			<string name="selection_group" value="archery_range" overrideParent="True" />
 			<group name="selection_obb_size">
 				<float name="x" value="1" />
 				<float name="y" value="1" />
@@ -311,8 +311,8 @@
 						<float name="action" value="0" />
 						<float name="command" value="0" />
 						<float name="popcap" value="0" />
-						<float name="food" value="0" />
-						<float name="wood" value="0" />
+						<float name="food" value="-4" overrideParent="True" />
+						<float name="wood" value="-5" overrideParent="True" />
 						<float name="stone" value="0" />
 						<float name="gold" value="0" />
 						<float name="militia_hre" value="0" />
@@ -357,9 +357,14 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
+					<state_tree_node name="cost_openingbranch" value="" overrideParent="True" />
+					<enum name="available_production_count_statemodel" value="" />
+					<bool name="available_production_count_is_shared" value="False" />
 				</group>
 				<group name="spawn_item" comment="archer - castle age " List.ItemID="-1372289220">
 					<instance_reference name="entity" value="" />
@@ -371,12 +376,12 @@
 					</group>
 					<instance_reference name="ui_menu" value="" />
 					<int name="number_to_spawn" value="1" />
-					<enum_table name="item_cost_adjustment">
+					<enum_table name="item_cost_adjustment" overrideParent="True">
 						<float name="action" value="0" />
 						<float name="command" value="0" />
 						<float name="popcap" value="0" />
-						<float name="food" value="0" />
-						<float name="wood" value="0" />
+						<float name="food" value="-4" />
+						<float name="wood" value="-5" />
 						<float name="stone" value="0" />
 						<float name="gold" value="0" />
 						<float name="militia_hre" value="0" />
@@ -421,9 +426,14 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
+					<state_tree_node name="cost_openingbranch" value="" overrideParent="True" />
+					<enum name="available_production_count_statemodel" value="" />
+					<bool name="available_production_count_is_shared" value="False" />
 				</group>
 				<group name="spawn_item" comment="archer - imperial age " List.ItemID="1160896842">
 					<instance_reference name="entity" value="" />
@@ -435,12 +445,12 @@
 					</group>
 					<instance_reference name="ui_menu" value="" />
 					<int name="number_to_spawn" value="1" />
-					<enum_table name="item_cost_adjustment">
+					<enum_table name="item_cost_adjustment" overrideParent="True">
 						<float name="action" value="0" />
 						<float name="command" value="0" />
 						<float name="popcap" value="0" />
-						<float name="food" value="0" />
-						<float name="wood" value="0" />
+						<float name="food" value="-4" />
+						<float name="wood" value="-5" />
 						<float name="stone" value="0" />
 						<float name="gold" value="0" />
 						<float name="militia_hre" value="0" />
@@ -485,9 +495,14 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
+					<state_tree_node name="cost_openingbranch" value="" overrideParent="True" />
+					<enum name="available_production_count_statemodel" value="" />
+					<bool name="available_production_count_is_shared" value="False" />
 				</group>
 				<group name="spawn_item" comment="crossbowman - castle age" List.ItemID="-921619350">
 					<instance_reference name="entity" value="" />
@@ -499,14 +514,14 @@
 					</group>
 					<instance_reference name="ui_menu" value="" />
 					<int name="number_to_spawn" value="1" />
-					<enum_table name="item_cost_adjustment">
+					<enum_table name="item_cost_adjustment" overrideParent="True">
 						<float name="action" value="0" />
 						<float name="command" value="0" />
 						<float name="popcap" value="0" />
-						<float name="food" value="0" />
+						<float name="food" value="-8" />
 						<float name="wood" value="0" />
 						<float name="stone" value="0" />
-						<float name="gold" value="0" />
+						<float name="gold" value="-4" />
 						<float name="militia_hre" value="0" />
 						<float name="merc_byz" value="0" />
 					</enum_table>
@@ -549,9 +564,14 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
+					<state_tree_node name="cost_openingbranch" value="" overrideParent="True" />
+					<enum name="available_production_count_statemodel" value="" />
+					<bool name="available_production_count_is_shared" value="False" />
 				</group>
 				<group name="spawn_item" comment="crossbowman - imperial age" List.ItemID="-765909055">
 					<instance_reference name="entity" value="" />
@@ -563,14 +583,14 @@
 					</group>
 					<instance_reference name="ui_menu" value="" />
 					<int name="number_to_spawn" value="1" />
-					<enum_table name="item_cost_adjustment">
+					<enum_table name="item_cost_adjustment" overrideParent="True">
 						<float name="action" value="0" />
 						<float name="command" value="0" />
 						<float name="popcap" value="0" />
-						<float name="food" value="0" />
+						<float name="food" value="-8" />
 						<float name="wood" value="0" />
 						<float name="stone" value="0" />
-						<float name="gold" value="0" />
+						<float name="gold" value="-4" />
 						<float name="militia_hre" value="0" />
 						<float name="merc_byz" value="0" />
 					</enum_table>
@@ -613,9 +633,14 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
+					<state_tree_node name="cost_openingbranch" value="" overrideParent="True" />
+					<enum name="available_production_count_statemodel" value="" />
+					<bool name="available_production_count_is_shared" value="False" />
 				</group>
 				<group name="spawn_item" comment="handcannon - imperial age + chemistry" List.ItemID="-2022056382">
 					<instance_reference name="entity" value="" />
@@ -627,14 +652,14 @@
 					</group>
 					<instance_reference name="ui_menu" value="" />
 					<int name="number_to_spawn" value="1" />
-					<enum_table name="item_cost_adjustment">
+					<enum_table name="item_cost_adjustment" overrideParent="True">
 						<float name="action" value="0" />
 						<float name="command" value="0" />
 						<float name="popcap" value="0" />
-						<float name="food" value="0" />
+						<float name="food" value="-12" />
 						<float name="wood" value="0" />
 						<float name="stone" value="0" />
-						<float name="gold" value="0" />
+						<float name="gold" value="-12" />
 						<float name="militia_hre" value="0" />
 						<float name="merc_byz" value="0" />
 					</enum_table>
@@ -674,9 +699,14 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
+					<state_tree_node name="cost_openingbranch" value="" overrideParent="True" />
+					<enum name="available_production_count_statemodel" value="" />
+					<bool name="available_production_count_is_shared" value="False" />
 				</group>
 				<group name="spawn_item" comment="horsearcher" List.ItemID="-1777740650">
 					<instance_reference name="entity" value="" />
@@ -738,9 +768,14 @@
 							<bool name="is_secondary" value="False" />
 							<instance_reference name="secondary_issuable" value="" />
 						</group>
+						<template_reference name="ui_caster_info" value="">
+						</template_reference>
 					</template_reference>
 					<string name="ui_tooltip_data_template" value="" />
 					<file name="ui_icon_name" value="" />
+					<state_tree_node name="cost_openingbranch" value="" />
+					<enum name="available_production_count_statemodel" value="" />
+					<bool name="available_production_count_is_shared" value="False" />
 				</group>
 			</list>
 			<list name="bonus_xp_from_hold_list">
@@ -767,6 +802,7 @@
 			<bool name="economic_rally_points_allowed" value="False" />
 			<bool name="always_use_economic_rally_points" value="False" />
 			<bool name="use_alternative_rally_point_system" value="False" />
+			<bool name="trade_only_economical_rally" value="False" />
 		</template_reference>
 	</list>
 	<uniqueid name="pbgid" value="166269" />

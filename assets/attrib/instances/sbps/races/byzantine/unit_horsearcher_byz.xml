@@ -57,6 +57,7 @@
 				<instance_reference name="ability" value="abilities\toggle_abilities\civ_core\core_formation_line" List.ItemID="-858822722" />
 				<instance_reference name="ability" value="abilities\toggle_abilities\civ_core\core_formation_spread" List.ItemID="-1590762542" />
 				<instance_reference name="ability" value="abilities\toggle_abilities\civ_core\core_formation_wedge" List.ItemID="1504677178" />
+				<instance_reference name="ability" value="abilities\timed_abilities\byzantine\hippodrome_triumph_byz" overrideParent="True" List.ItemID="-2081732853" />
 			</list>
 		</template_reference>
 		<template_reference name="squadexts" value="sbpextensions\squad_type_ext" List.ItemID="-136741945" List.ParentItemID="-136741945">

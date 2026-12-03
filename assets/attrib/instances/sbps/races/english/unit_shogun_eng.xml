@@ -265,6 +265,7 @@
 				<instance_reference name="ability" value="abilities\toggle_abilities\civ_core\core_formation_line" List.ItemID="393741312" />
 				<instance_reference name="ability" value="abilities\toggle_abilities\civ_core\core_formation_spread" List.ItemID="-153514393" />
 				<instance_reference name="ability" value="abilities\always_on_abilities\core\military_charge" List.ItemID="-592527955" />
+				<instance_reference name="ability" value="abilities\always_on_abilities\lancaster\a_house_unifed_lan_damage" List.ItemID="-847891972" />
 			</list>
 			<int name="ui_combine_priority" value="0" />
 			<group name="squad_orders">
@@ -448,6 +449,8 @@
 									<bool name="is_secondary" value="False" />
 									<instance_reference name="secondary_issuable" value="" />
 								</group>
+								<template_reference name="ui_caster_info" value="">
+								</template_reference>
 							</template_reference>
 							<bool name="do_requirement_check_for_construction_on_existing_item" value="False" />
 							<float name="construction_range" value="0" />
