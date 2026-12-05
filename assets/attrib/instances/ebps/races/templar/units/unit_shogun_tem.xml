@@ -63,6 +63,9 @@
 				</list>
 			</list>
 		</template_reference>
+		<template_reference name="exts" value="ebpextensions\statemodel_ext" List.ItemID="1083066112" List.ParentItemID="1083066112">
+			<instance_reference name="schema" value="statemodel_schema\units\civilizations\templar\teutonic_knight_tem" overrideParent="True" />
+		</template_reference>
 		<template_reference name="exts" value="ebpextensions\combat_ext" List.ItemID="1762200638" List.ParentItemID="1762200638">
 			<list name="hardpoints">
 				<group name="hardpoint" List.ItemID="1534383478" List.ParentItemID="1534383478">
